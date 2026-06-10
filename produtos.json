@@ -1,0 +1,93 @@
+[
+    {
+        "id": 1,
+        "nome": "mangas de sensi life",
+        "preco": 165.00,
+        "categoria": "manga",
+        "imagem": "https://m.media-amazon.com/images/I/612NIDd26EL._AC_UF1000,1000_QL80_.jpg",
+        "descricao": "Teclado mecânico compacto layout 60% com switches lineares silenciosos e retroiluminação branca sutil. Perfeito para setups minimalistas."
+    },
+    {
+        "id": 2,
+        "nome": "mangas de dragon ball Z",
+        "preco": 120.50,
+        "categoria": "manga",
+        "imagem": "https://http2.mlstatic.com/D_NQ_NP_751170-MLB80711652074_112024-O.webp",
+        "descricao": "Mouse sem fio ergonômico com carregamento USB-C e sensor de alta precisão que funciona até em superfícies de vidro."
+    },
+    {
+        "id": 3,
+        "nome": "mario galaxy",
+        "preco": 60.00,
+        "categoria": "jogos",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzbj6WF8qiglx8qmlpm8755V2NMspHH4HNU4J5ibVQU3XX4J4yF1lwz01m&s=10",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+  },
+  {
+        "id": 4,
+        "nome": "dragon ball",
+        "preco": 200.00,
+        "categoria": "manga",
+        "imagem": "https://crehana-blog.imgix.net/media/filer_public/85/5b/855bc435-a2c6-450c-b342-e84c48c7c177/dragonball-manga.jpg?auto=format&q=50",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    },
+ {
+        "id": 5,
+        "nome": "need for spreed heat",
+        "preco": 80.00,
+        "categoria": "jogos",
+        "imagem": "https://media-blog.cdnandroid.com/wp-content/uploads/2021/03/01180624/imagem-1-de-Divirta-se-com-os-melhores-jogos-de-corrida-para-Android.jpg",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    },
+ {
+        "id": 6,
+        "nome": "manga de takehiko inoue",
+        "preco": 70.00,
+        "categoria": "manga",
+        "imagem": "https://http2.mlstatic.com/D_612151-MLU77443640815_072024-C.jpg",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    },
+ {
+        "id": 7,
+        "nome": "manga de one piece",
+        "preco": 90.00,
+        "categoria": "manga",
+        "imagem": "https://upload.wikimedia.org/wikipedia/pt/f/ff/One_Piece_vol._01.jpg",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    },
+
+ {
+        "id": 8,
+        "nome": "Smash Bros Ultimate",
+        "preco": 40.00,
+        "categoria": "jogos",
+        "imagem": "https://m.media-amazon.com/images/I/613aVcNKViL._AC_UF1000,1000_QL80_.jpg",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    },
+
+ {
+        "id": 9,
+        "nome": "mario kart 8 deluxe",
+        "preco": 220.00,
+        "categoria": "jogos",
+        "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsskYIFONMnF-m8ZWVTacrOQh4YGuwd9YMqhOc6lLjaApBPejHb6enUAc&s=10",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    },
+
+
+
+ {
+        "id": 10,
+        "nome": "Mario + Rabbids Kingdom Battle - LOOSE",
+        "preco": 920.00,
+        "categoria": "jogos",
+        "imagem": "https://cdn.awsli.com.br/600x450/1385/1385452/produto/313613628/whatsapp-image-2024-10-22-at-10-53-04-auphcmaqcx.jpeg",
+        "descricao": "Headphone circumaural com cancelamento ativo de ruído e assinatura de som flat para produtores e audiófilos."
+    }
+
+
+
+
+]
+
+
